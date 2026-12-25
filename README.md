@@ -1,7 +1,7 @@
 # تطبيق مكتب الكرادي
 
 - صفحة التنزيل: https://baqeralfahad11-ship-it.github.io/karadi-app/
-- تنزيل مباشر: https://github.com/baqeralfahad11-ship-it/karadi-app/releases/latest/download/karadi.apk
+- تنزيل مباشر: https://baqeralfahad11-ship-it.github.io/karadi-app/karadi.apk
 
 الإصدار 1.0.1، بتاريخ 25 كانون الأول 2026، لهواتف Android. مجاني، بلا تسجيل وبلا إعلانات.
 
